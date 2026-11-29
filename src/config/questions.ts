@@ -80,4 +80,13 @@ export const QUESTIONS: DailyQuestion[] = [
     kind: "choice",
     choices: ["Delicious", "Okay", "Disgusting"],
   },
+  { id: "little-luxury", text: "What's a little luxury you never want to give up?", kind: "free" },
+  { id: "first-impression", text: "What was your first impression of me?", kind: "free" },
+  {
+    id: "breakfast",
+    text: "Perfect breakfast?",
+    kind: "choice",
+    choices: ["Sweet", "Savoury", "Just coffee", "Phở"],
+  },
+  { id: "green-flag", text: "What's a green flag you notice early in someone?", kind: "free" },
 ];
